@@ -1,0 +1,172 @@
+[
+  {
+    "meta": {
+      "timestamp_ms": 38407,
+      "frame_id": 75,
+      "session_id": "ESTC_20260427_125301",
+      "datetime": "2026-04-27T12:53:42.624681"
+    },
+    "visual": {
+      "total_persons": 1,
+      "detections": [
+        {
+          "zone": "center",
+          "behavior": "hand_raised",
+          "confidence": 0.545,
+          "bbox": [0, 0, 640, 480],
+          "distance": "unknown"
+        }
+      ],
+      "objects_detected": []
+    },
+    "classroom_summary": {
+      "hand_raised_count": 1,
+      "confused_count": 0,
+      "attentive_count": 0,
+      "admin_entry_count": 0,
+      "total_persons": 1,
+      "attention_score": 0.0,
+      "order_status": "needs_intervention"
+    },
+    "priority_actions": [
+      {
+        "priority": 2,
+        "trigger": "hand_raised_25.4s",
+        "action": "give_floor",
+        "speech_darija": "\u062a\u0641\u0636\u0644",
+        "target": "center"
+      }
+    ]
+  },
+  {
+    "meta": {
+      "timestamp_ms": 52100,
+      "frame_id": 102,
+      "session_id": "ESTC_20260427_125301",
+      "datetime": "2026-04-27T12:54:12.100000"
+    },
+    "visual": {
+      "total_persons": 3,
+      "detections": [
+        {
+          "zone": "left",
+          "behavior": "confused",
+          "confidence": 0.78,
+          "bbox": [10, 20, 200, 300],
+          "distance": "near"
+        },
+        {
+          "zone": "right",
+          "behavior": "attentive",
+          "confidence": 0.90,
+          "bbox": [400, 20, 630, 300],
+          "distance": "near"
+        }
+      ],
+      "objects_detected": []
+    },
+    "classroom_summary": {
+      "hand_raised_count": 0,
+      "confused_count": 1,
+      "attentive_count": 1,
+      "admin_entry_count": 0,
+      "total_persons": 3,
+      "attention_score": 0.45,
+      "order_status": "normal"
+    },
+    "priority_actions": [
+      {
+        "priority": 1,
+        "trigger": "confusion_detected",
+        "action": "check_understanding",
+        "speech_darija": "\u0648\u0627\u0634 \u0641\u0647\u0645\u062a\u064a\u061f",
+        "target": "left"
+      }
+    ]
+  },
+  {
+    "meta": {
+      "timestamp_ms": 65000,
+      "frame_id": 130,
+      "session_id": "ESTC_20260427_125301",
+      "datetime": "2026-04-27T12:54:25.000000"
+    },
+    "visual": {
+      "total_persons": 0,
+      "detections": [],
+      "objects_detected": []
+    },
+    "classroom_summary": {
+      "hand_raised_count": 0,
+      "confused_count": 0,
+      "attentive_count": 0,
+      "admin_entry_count": 0,
+      "total_persons": 0,
+      "attention_score": 0.0,
+      "order_status": "empty"
+    },
+    "priority_actions": []
+  },
+  {
+    "meta": {
+      "timestamp_ms": 80000,
+      "frame_id": 160,
+      "session_id": "ESTC_20260427_125301",
+      "datetime": "2026-04-27T12:54:40.000000"
+    },
+    "visual": {
+      "total_persons": 5,
+      "detections": [
+        {
+          "zone": "center",
+          "behavior": "attentive",
+          "confidence": 0.88,
+          "bbox": [100, 50, 540, 430],
+          "distance": "far"
+        }
+      ],
+      "objects_detected": []
+    },
+    "classroom_summary": {
+      "hand_raised_count": 0,
+      "confused_count": 0,
+      "attentive_count": 5,
+      "admin_entry_count": 0,
+      "total_persons": 5,
+      "attention_score": 0.85,
+      "order_status": "normal"
+    },
+    "priority_actions": []
+  },
+  {
+    "meta": {
+      "timestamp_ms": 95000,
+      "frame_id": 190,
+      "session_id": "ESTC_20260427_125301",
+      "datetime": "2026-04-27T12:54:55.000000"
+    },
+    "visual": {
+      "total_persons": 4,
+      "detections": [
+        {
+          "zone": "right",
+          "behavior": "attentive",
+          "confidence": 0.60,
+          "bbox": [300, 50, 600, 400],
+          "distance": "near"
+        }
+      ],
+      "objects_detected": []
+    },
+    "classroom_summary": {
+      "hand_raised_count": 0,
+      "confused_count": 0,
+      "attentive_count": 2,
+      "admin_entry_count": 0,
+      "total_persons": 4,
+      "attention_score": 0.15,
+      "order_status": "needs_intervention"
+    },
+    "priority_actions": []
+  }
+]
