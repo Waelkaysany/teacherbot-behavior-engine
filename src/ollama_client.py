@@ -27,13 +27,13 @@ class OllamaClient:
         self.base_url = base_url.rstrip("/")
         self.generate_url = f"{self.base_url}/api/generate"
 
-    def generate(self, prompt: str, timeout: int = 120) -> str:
+    def generate(self, prompt: str, timeout: int = 600) -> str:
         """
         Send a prompt to Ollama and return the complete response text.
 
         Args:
             prompt:  The full prompt string to send.
-            timeout: Request timeout in seconds (default 120s for local LLMs).
+            timeout: Request timeout in seconds (default 600s for local LLMs).
 
         Returns:
             The model's raw text response.
